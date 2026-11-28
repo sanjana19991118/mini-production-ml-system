@@ -1,0 +1,28 @@
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and generated model artifacts
+*.csv
+*.joblib
+artifacts/*.json
+
+# Generated reports and outputs; keep their directory placeholders
+outputs/*
+!outputs/.gitkeep
+plots/*
+!plots/.gitkeep
+
+# Temporary files, logs, coverage, and operating-system clutter
+*.tmp
+*.temp
+*.log
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
